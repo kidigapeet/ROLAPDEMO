@@ -151,8 +151,6 @@ Use matplotlib or seaborn for charts:
 
 Bar charts of average salary per department
 
-Pie charts of employee distribution
-
 Drill-down visualizations
 
 Example:
